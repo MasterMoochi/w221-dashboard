@@ -597,30 +597,33 @@
 /* ---- LIVE data: auto-updated by scheduled tasks. Edit ONLY between the markers. ---- */
 /*LIVE-START*/
 const LIVE = {
-  "updated": "2026-10-29",
+  "updated": "2026-11-02",
   "updatedBy": "Claude (manual catch-up, daily + weekly)",
   "daily": {
-    "date": "2026-10-28",
-    "netSales": 3116.53,
-    "transactions": 251,
-    "laborPct": 23.5,
-    "debrief": "Wed $3,117 on 251 checks, labor 23.5% on 44.33 hrs (last Wed $2,976, 226 checks, 24.1%); right at the four-Wednesday average of $3,111. Drive thru 60%, dine in 34%, app share 5.5%; night $964, 30.9% of sales (last Wed $1,101). Promo $818. One employee discount ($5.44, Andrew Renier) and one manager discount ($7.37, Jacob Kresin, authorized by mu). Cash: bank variance -$15.18, no paid outs.",
+    "date": "2026-11-01",
+    "netSales": 2117.41,
+    "transactions": 136,
+    "laborPct": 22.7,
+    "debrief": "Sun $2,117 on 136 checks, labor 22.7% (last Sun $2,347, 142 checks, 21.3%); 10.5% under the four-Sunday average of $2,367. Drive thru 53%, dine in 39%, app share 8.1%; night $405, 19.1% of sales (last Sun $817). Employee discounts 3 for $22.96; no manager discounts. Thu-Sat: Thu $2,729, Fri $3,211, Sat (Halloween) $2,726.",
     "alerts": [
-      "Wed: check average $12.42, under $12.50",
-      "Wed: app share 5.5% (DoorDash $125, Uber $19, Olo $26), under 8%"
+      "Thu 10/29: bank variance +$100.62 with no paid outs",
+      "Thu 10/29: labor 25.5%, over 25%",
+      "Jacob Kresin rang and authorized his own manager discounts: Thu check 278 $7.48, Fri check 487 $2.59",
+      "Over-cap employee discounts: Fri check 507 $9.26 and Sun check 843 $15.36 (both Kooper Blackwelder)",
+      "Shared Jimmy 221 login used for 2 employee discounts Sat",
+      "App share under 8%: Thu 6.0%, Fri 5.6%, Sat 6.7%"
     ]
   },
   "weekly": {
-    "weekStart": "2026-10-19",
-    "netSales": 20320.11,
-    "laborPct": 20.7,
-    "cogsPct": 22.9,
+    "weekStart": "2026-10-26",
+    "netSales": 18829.38,
+    "laborPct": 21.9,
+    "cogsPct": 25.8,
     "alerts": [
-      "Net $20,320, up 8.3% from $18,761 (week of 10/12); labor 20.7% and COGS 22.9% (food $4,585, paper $68)",
-      "Employee discounts 17 for $79.06, over the $60 weekly line; one day at $18.98",
-      "Manager discounts 6 for $43.31, over the $40 weekly line",
-      "Week of 10/12: labor 23.1%, up 2.65 points while sales fell 4.9% (Sun 10/18 at 33.8%); employee discounts $94.89, manager $52.96",
-      "Mix, week of 10/19: hot dogs 43.3%, fries 26.2%, corn dogs 9.3%, drinks 11.9%, Tastee 5.6%, burgers 5.1%"
+      "Net $18,829, down 7.3% from $20,320; labor 21.9% and COGS 25.8% (food $4,772, paper $86)",
+      "Employee discounts 11 for $71.49, over the $60 weekly line; 11/1 at $22.96 and 10/27 at $18.46",
+      "Manager discounts 6 for $37.63, under the $40 line",
+      "Mix: hot dogs 42.5%, fries 26.1%, corn dogs 10.7%, drinks 11.7%, Tastee 4.9%, burgers 4.4%"
     ]
   },
   "monthly": {
@@ -647,7 +650,7 @@ const LIVE = {
 };
 /*LIVE-END*/
 /*HR-START*/
-    const HOURLY = {"date":"2026-10-28","hours":[["9a",24.4],["10a",115.01],["11a",582.5],["12p",598.25],["1p",275.71],["2p",227.41],["3p",110.4],["4p",218.94],["5p",201.96],["6p",275.69],["7p",182.24],["8p",94.01],["9p",158.7],["10p",51.31]]};
+    const HOURLY = {"date":"2026-11-01","hours":[["9a",44.03],["10a",218.27],["11a",124.43],["12p",389.1],["1p",310.72],["2p",239.98],["3p",280.28],["4p",105.14],["5p",185.62],["6p",87.02],["7p",67.43],["8p",39.37],["9p",26.02]]};
     /*HR-END*/
 function debriefChartHTML(){
   if (typeof HOURLY === "undefined" || !HOURLY.hours || !HOURLY.hours.length) return "";
@@ -786,7 +789,7 @@ const EMP_PUNCH = [
 ["2026-08-16","Carina Carrasco",17.56,"301"],["2026-08-16","Eduar Gramajo",4.94,"301"]];
 /*EMP-END*/
 /*SHIFT-START*/
-const SHIFT_META = { "updated":"2026-10-29", "pct":50, "offShiftOK":true, "scope":"own meal only", "capDisc":8.00,
+const SHIFT_META = { "updated":"2026-11-02", "pct":50, "offShiftOK":true, "scope":"own meal only", "capDisc":8.00,
   "policy":"Employee discount is \u003cb\u003e50% off\u003c/b\u003e, valid \u003cb\u003eanytime \u2014 on shift or off\u003c/b\u003e, and it covers \u003cb\u003ethat person\u2019s own meal only\u003c/b\u003e. So the time of a ring is never itself a violation \u2014 the size is. At 50% off, one meal comes off at roughly $4\u2013$7, so anything discounting more than $8.00 means more than one meal left on that ticket.",
   "note":"Punches come from Simphony \u2192 My Reports \u2192 Labor \u2192 Time Card Detail. The discount log comes from the Library report \u201cDiscounts by Revenue Center and Check\u201d. The daily task refreshes both each morning." };
 // [date, employee, clockIn, clockOut, hours] — Simphony Time Card Detail, 8/17–8/23
@@ -1055,7 +1058,17 @@ const SHIFT_DISC = [
   ["2026-10-27","8:49 PM",805,"Employee Discount",10.49,"Marissa Caston"],
   ["2026-10-27","9:19 PM",809,"Manager Discount",8,"Andrew Renier"],
   ["2026-10-28","3:47 PM",974,"Manager Discount",7.37,"Jacob Kresin"],
-  ["2026-10-28","9:01 PM",67,"Employee Discount",5.44,"Andrew Renier"]
+  ["2026-10-28","9:01 PM",67,"Employee Discount",5.44,"Andrew Renier"],
+  ["2026-10-29","9:06 PM",278,"Manager Discount",7.48,"Jacob Kresin"],
+  ["2026-10-29","10:10 PM",288,"Employee Discount",3.74,"Jacob Kresin"],
+  ["2026-10-30","3:26 PM",433,"Employee Discount",5.14,"Kooper Blackwelder"],
+  ["2026-10-30","6:46 PM",487,"Manager Discount",2.59,"Jacob Kresin"],
+  ["2026-10-30","8:53 PM",507,"Employee Discount",9.26,"Kooper Blackwelder"],
+  ["2026-10-31","1:47 PM",583,"Employee Discount",5.14,"register (Jimmy)"],
+  ["2026-10-31","6:33 PM",655,"Employee Discount",1.35,"register (Jimmy)"],
+  ["2026-11-01","2:19 PM",778,"Employee Discount",4.91,"Kaomy Garcia"],
+  ["2026-11-01","8:45 PM",843,"Employee Discount",15.36,"Kooper Blackwelder"],
+  ["2026-11-01","9:03 PM",845,"Employee Discount",2.69,"Jamiel (Card) Jamiel (card)"]
 ];
 /*SHIFT-END*/
 /*PFG-START*/
