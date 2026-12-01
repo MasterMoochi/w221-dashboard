@@ -597,20 +597,17 @@
 /* ---- LIVE data: auto-updated by scheduled tasks. Edit ONLY between the markers. ---- */
 /*LIVE-START*/
 const LIVE = {
-  "updated": "2026-11-30",
-  "updatedBy": "Claude (manual catch-up, 11/25 to 11/29)",
+  "updated": "2026-12-01",
+  "updatedBy": "Claude (manual catch-up, 11/30)",
   "daily": {
-    "date": "2026-11-29",
-    "netSales": 1734.03,
-    "transactions": 100,
-    "laborPct": 23.4,
-    "debrief": "Sun 11/29: $1,734.03 net on 100 checks, down 27% from last Sunday ($2,371.23 on 144). Labor 23.4%. No employee or manager discounts. Mix: drive thru 58.5%, dine in 29.3%, apps 12.2%. Top deal Offer #430 on 4 checks. Thanksgiving 11/26 closed; 11/25 to 11/28 backfilled.",
+    "date": "2026-11-30",
+    "netSales": 2500.22,
+    "transactions": 180,
+    "laborPct": 20.73,
+    "debrief": "Monday net $2,500.22 on 180 checks (avg $13.89), up 4.3% from last Monday; labor 20.73%. No employee or manager discounts rung. Drive thru 65%, dine in 28%, apps 6.4%.",
     "alerts": [
-      "Fri 11/27: $460 paid out (over $200). Bank variance matches; $0.19 unexplained.",
-      "Fri 11/27: Gift Cards column negative ($10.00) in Peachworks.",
-      "Wed 11/25: manager discount $10.66 on check 401 (Corn Dog, Sml Fry) rung and authorized by Jacob Kresin.",
-      "Sat 11/28: employee discount $9.11 on 5 items, check 745 (Jacob Kresin), over the $6 cap.",
-      "App share under 8% on 11/25 (7.9%), 11/27 (6.9%) and 11/28 (5.6%)."
+      "App share 6.4% (delivery + Olo $159.72), below the 8% floor",
+      "Paid outs $794.70 vs bank variance $720.95: unexplained -$73.75, just under the $75 line"
     ]
   },
   "weekly": {
@@ -649,7 +646,7 @@ const LIVE = {
 };
 /*LIVE-END*/
 /*HR-START*/
-const HOURLY = {"date":"2026-11-29","hours":[["9a",10.59],["10a",82.95],["11a",210.03],["12p",403.13],["1p",175.23],["2p",172.59],["3p",160.42],["4p",99.4],["5p",143.9],["6p",45.89],["7p",88.24],["8p",137.87],["9p",3.79]]};
+const HOURLY = {"date":"2026-11-30","hours":[["10a",74.65],["11a",220.85],["12p",439.76],["1p",390.64],["2p",230.44],["3p",269.23],["4p",296.95],["5p",168.75],["6p",152.56],["7p",64.62],["8p",142.45],["9p",31.77],["10p",17.55]]};
 /*HR-END*/
 function debriefChartHTML(){
   if (typeof HOURLY === "undefined" || !HOURLY.hours || !HOURLY.hours.length) return "";
@@ -788,7 +785,7 @@ const EMP_PUNCH = [
 ["2026-08-16","Carina Carrasco",17.56,"301"],["2026-08-16","Eduar Gramajo",4.94,"301"]];
 /*EMP-END*/
 /*SHIFT-START*/
-const SHIFT_META = { "updated":"2026-11-30", "pct":50, "offShiftOK":true, "scope":"own meal only", "capDisc":8.00,
+const SHIFT_META = { "updated":"2026-12-01", "pct":50, "offShiftOK":true, "scope":"own meal only", "capDisc":8.00,
   "policy":"Employee discount is \u003cb\u003e50% off\u003c/b\u003e, valid \u003cb\u003eanytime \u2014 on shift or off\u003c/b\u003e, and it covers \u003cb\u003ethat person\u2019s own meal only\u003c/b\u003e. So the time of a ring is never itself a violation \u2014 the size is. At 50% off, one meal comes off at roughly $4\u2013$7, so anything discounting more than $8.00 means more than one meal left on that ticket.",
   "note":"Punches come from Simphony \u2192 My Reports \u2192 Labor \u2192 Time Card Detail. The discount log comes from the Library report \u201cDiscounts by Revenue Center and Check\u201d. The daily task refreshes both each morning." };
 // [date, employee, clockIn, clockOut, hours] — Simphony Time Card Detail, 8/17–8/23
